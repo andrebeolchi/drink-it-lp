@@ -48,6 +48,24 @@
       "shortRule": "Quien ya lo hizo, pierde",
       "rules": "El que sacó la carta hace una afirmación: **\"Yo nunca [algo]\"**.\n\nTodos los que **ya lo hayan hecho** reciben **1 penalización**.\n\n**Ejemplo:** *\"Yo nunca he viajado al extranjero\"*. Quienes ya hayan viajado, pierden.\n\nMarca quién perdió en la lista de abajo."
     },
+    "hive_mind": {
+      "title": "Mente Colectiva",
+      "description": "Di una categoría y cuenta hasta 3. Todos gritan una respuesta a la vez. Quien no coincida con nadie, pierde.",
+      "shortRule": "Piensa igual que alguien o pierde",
+      "rules": "El que sacó la carta dice una **categoría** y cuenta **1, 2, 3**. Todos, incluido quien la sacó, gritan **una respuesta** a la vez.\n\n**Ejemplo:** *\"¡Sabor de pizza!\"*\n\n- Quien diga lo mismo que otra persona **se salva**\n- Quien no coincida con nadie **pierde**\n- Si nadie coincide, pierde **solo quien sacó la carta**\n- Quien tarde o cambie su respuesta también **pierde**\n\nMarca quién perdió en la lista de abajo."
+    },
+    "most_likely": {
+      "title": "Quién es Más Probable",
+      "description": "Completa la frase 'Quién es más probable que...' y cuenta hasta 3. Todos señalan a alguien. El más señalado pierde.",
+      "shortRule": "El más señalado pierde",
+      "rules": "El que sacó la carta completa la frase **\"Quién es más probable que...\"** y cuenta **1, 2, 3**.\n\nAl llegar a tres, todos **señalan a alguien** a la vez.\n\n**Ejemplo:** *\"...le escriba a su ex hoy?\"*\n\n- El **más señalado pierde**\n- Si hay empate, **pierden todos los empatados**\n- Puedes señalarte a ti mismo\n\nMarca quién perdió en la lista de abajo."
+    },
+    "two_truths": {
+      "title": "Dos Verdades y una Mentira",
+      "description": "Di tres cosas sobre ti: dos verdades y una mentira. A la de tres, todos muestran con los dedos cuál es la mentira. Quien falle, pierde.",
+      "shortRule": "Descubre la mentira",
+      "rules": "El que sacó la carta dice **tres cosas** sobre sí mismo: **dos verdades** y **una mentira**.\n\nLuego cuenta **1, 2, 3** y todos los demás muestran con los dedos (**1**, **2** o **3**) cuál creen que es la **mentira**.\n\n**Ejemplo:** *\"Una vez me echaron de una boda\"*\n\n- Quien falle **pierde**\n- Si **todos aciertan**, pierde quien sacó la carta\n\nMarca quién perdió en la lista de abajo."
+    },
     "putinha": {
       "title": "Juego del Compañero",
       "description": "Elige a un jugador. Cada vez que tú recibas una penalización, esa persona también recibe una (hasta 3 veces).",
@@ -78,17 +96,35 @@
       "shortRule": "¡Pim y Pow siguen la ronda; en el Pam, señala al siguiente!",
       "rules": "El que sacó la carta empieza diciendo **\"Pim\"**. El siguiente jugador en sentido horario dice **\"Pow\"**. El tercer jugador debe decir **\"Pam\"** y, obligatoriamente, **señalar a cualquier persona** de la mesa. El juego se reinicia inmediatamente con la persona señalada diciendo **\"Pim\"**, y la secuencia continúa a partir de ella.\n\n**Pierde quien:**\n- Diga la palabra incorrecta en la secuencia\n- Tarde demasiado en responder\n- Olvide señalar en el \"Pam\"\n- Diga \"Pim\" fuera de tiempo (sin haber sido señalado en el turno anterior)"
     },
+    "i_went": {
+      "title": "Yo Fui...",
+      "description": "Empieza con \"Yo fui...\". Cada uno repite la frase entera y añade una palabra. Quien se equivoque, pierde.",
+      "shortRule": "Repite la frase y añade una palabra",
+      "rules": "El que sacó la carta empieza la frase con **\"Yo fui...\"**. En sentido **horario**, cada jugador repite la frase **entera** y añade **una palabra nueva** al final.\n\n**Ejemplo:**\n- *\"Yo fui al mercado\"*\n- *\"Yo fui al mercado y compré\"*\n- *\"Yo fui al mercado y compré pan\"*\n- *\"Yo fui al mercado y compré pan y jamón\"*\n\nLas palabras de enlace (como *y*, *al*, *de*) no cuentan como palabra nueva.\n\n**Pierde quien:**\n- Olvide o cambie una palabra\n- Se equivoque en el orden\n- Tarde demasiado en continuar"
+    },
     "salute": {
       "title": "Saludo Militar",
       "description": "¡Atento a los gestos! El último en hacer el saludo militar discretamente, pierde.",
       "shortRule": "El último en imitar el saludo pierde",
       "rules": "El que sacó la carta debe, en **cualquier momento** del juego y de la forma más **discreta posible**, ponerse la mano en la frente en señal de saludo militar.\n\nA partir del momento en que lo noten, todos los demás jugadores deben imitar el gesto lo más rápido posible.\n\nEl **último** en darse cuenta y hacer el gesto, **pierde**."
     },
+    "statue": {
+      "title": "Estatua",
+      "description": "Guarda esta carta. Cuando quieras, quédate inmóvil sin avisar. El último en convertirse en estatua pierde.",
+      "shortRule": "El último en congelarse pierde",
+      "rules": "El que sacó la carta la **guarda** y elige cuándo usarla, en **cualquier momento** del juego.\n\nPara usarla, **congela todo el cuerpo** sin avisar a nadie. Quien se dé cuenta debe **congelarse también**, en silencio.\n\nEl **último** en convertirse en estatua **pierde**.\n\nDespués, toca al jugador que guardó la carta para registrar quién perdió."
+    },
     "jokenpo": {
       "title": "Cachipún",
       "description": "Desafía a alguien a un duelo de Piedra, Papel o Tijera. Al mejor de 3. Quien pierda, recibe la penalización.",
       "shortRule": "Al mejor de 3 gana",
       "rules": "El que sacó la carta elige a **1 oponente**.\n\nJueguen **Piedra, Papel o Tijera**, al mejor de 3 rondas.\n\nQuien obtenga **menos victorias, recibe la penalización**.\n\nEn caso de empate tras 3 rondas, jueguen una ronda extra hasta desempatar."
+    },
+    "auction": {
+      "title": "Subasta",
+      "description": "Desafía a alguien: ¿cuántas cosas de una categoría pueden decir en 20 segundos? Suban la apuesta hasta que alguien diga '¡Lo dudo!'.",
+      "shortRule": "Sube la apuesta o duda",
+      "rules": "El que sacó la carta elige a **1 oponente**. La mesa elige una **categoría**.\n\nEmpezando por quien sacó la carta, los dos suben la apuesta de cuántas cosas pueden decir en **20 segundos**: *\"Digo 5\"*, *\"Digo 7\"*...\n\nCuando alguien diga **\"¡Lo dudo!\"**, inicia el tiempo. El otro debe cumplir su apuesta, sin repetir.\n\n**Ejemplo:** *equipos de fútbol*\n\n- **Cumplió:** pierde quien dudó\n- **No cumplió:** pierde quien apostó"
     },
     "eye_to_eye": {
       "title": "Ojo a Ojo",

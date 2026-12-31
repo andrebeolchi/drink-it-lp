@@ -48,6 +48,24 @@
       "shortRule": "Whoever has done it loses",
       "rules": "The card drawer makes a statement: **\"Never have I ever [done something]\"**.\n\nEveryone who **has already done** that takes **1 penalty**.\n\n**Example:** *\"Never have I ever been abroad\"*. Anyone who has traveled gets penalized.\n\nMark whoever lost on the list below."
     },
+    "hive_mind": {
+      "title": "Hive Mind",
+      "description": "Name a category and count to 3. Everyone shouts an answer at the same time. Whoever matches nobody loses.",
+      "shortRule": "Think like someone else or lose",
+      "rules": "The card drawer names a **category** and counts **1, 2, 3**. Everyone, including the drawer, shouts **one answer** at the same time.\n\n**Example:** *\"Pizza topping!\"*\n\n- Whoever says the same as someone else is **safe**\n- Whoever matches nobody **loses**\n- If nobody matches, **only the drawer** loses\n- Whoever is late or changes their answer also **loses**\n\nMark who lost in the list below."
+    },
+    "most_likely": {
+      "title": "Most Likely To",
+      "description": "Finish the sentence 'Who is most likely to...' and count to 3. Everyone points at someone. The most pointed at loses.",
+      "shortRule": "Most pointed at loses",
+      "rules": "The card drawer finishes the sentence **\"Who is most likely to...\"** and counts **1, 2, 3**.\n\nOn three, everyone **points at someone** at the same time.\n\n**Example:** *\"...text their ex tonight?\"*\n\n- The person **most pointed at loses**\n- In a tie, **everyone tied loses**\n- You may point at yourself\n\nMark who lost in the list below."
+    },
+    "two_truths": {
+      "title": "Two Truths and a Lie",
+      "description": "Say three things about yourself: two truths and a lie. On three, everyone shows with their fingers which is the lie. Whoever is wrong loses.",
+      "shortRule": "Spot the lie",
+      "rules": "The card drawer says **three things** about themselves: **two truths** and **one lie**.\n\nThen they count **1, 2, 3** and everyone else shows with their fingers (**1**, **2** or **3**) which one they think is the **lie**.\n\n**Example:** *\"I was once kicked out of a wedding\"*\n\n- Whoever is wrong **loses**\n- If **everyone is right**, the drawer loses\n\nMark who lost in the list below."
+    },
     "putinha": {
       "title": "Sidekick Game",
       "description": "Choose a player. Every time you get penalized, that person does too (up to 3 times).",
@@ -78,17 +96,35 @@
       "shortRule": "Pim and Pow follow the circle; on Pam, point to the next!",
       "rules": "The card drawer starts by saying **\"Pim\"**. The next player clockwise says **\"Pow\"**. The third player must say **\"Pam\"** and, obligatorily, **point at any person** at the table. The game immediately restarts with the pointed person saying **\"Pim\"**, and the sequence continues from them.\n\n**Loses who:**\n- Says the wrong word in the sequence\n- Takes too long to answer\n- Forgets to point on \"Pam\"\n- Says \"Pim\" out of turn (without being pointed at in the previous turn)"
     },
+    "i_went": {
+      "title": "I Went...",
+      "description": "Start with \"I went...\". Each player repeats the whole sentence and adds one word. Whoever messes up loses.",
+      "shortRule": "Repeat the sentence and add a word",
+      "rules": "The card drawer starts the sentence with **\"I went...\"**. Going **clockwise**, each player repeats the **whole** sentence and adds **one new word** at the end.\n\n**Example:**\n- *\"I went to the market\"*\n- *\"I went to the market and bought\"*\n- *\"I went to the market and bought bread\"*\n- *\"I went to the market and bought bread and ham\"*\n\nSmall linking words (like *and*, *to*, *the*) don't count as the new word.\n\n**You lose if you:**\n- Forget or change a word\n- Get the order wrong\n- Take too long to continue"
+    },
     "salute": {
       "title": "Salute",
       "description": "Pay attention to gestures! The last one to salute discreetly loses.",
       "shortRule": "The last one to copy the salute loses",
       "rules": "The card drawer must, at **any moment** of the game and as **discreetly as possible**, place their hand to their forehead in a salute gesture.\n\nAs soon as they notice, all other players must copy the gesture as fast as possible.\n\nThe **last** one to notice and do the gesture **loses**."
     },
+    "statue": {
+      "title": "Statue",
+      "description": "Keep this card. Whenever you like, freeze without warning. The last one to turn into a statue loses.",
+      "shortRule": "Last to freeze loses",
+      "rules": "The card drawer **keeps it** and chooses when to use it, at **any moment** of the game.\n\nTo use it, **freeze your whole body** without telling anyone. Whoever notices must **freeze too**, in silence.\n\nThe **last** one to become a statue **loses**.\n\nThen tap the player who kept the card to record who lost."
+    },
     "jokenpo": {
       "title": "Rock-Paper-Scissors",
       "description": "Challenge someone to a Rock-Paper-Scissors duel. Best of 3. Whoever loses gets penalized.",
       "shortRule": "Best of 3 wins",
       "rules": "The drawer chooses **1 opponent**.\n\nPlay **Rock-Paper-Scissors**, best of 3 rounds.\n\nWhoever gets **fewer wins gets penalized**.\n\nIn case of a tie after 3 rounds, play an extra round until the tie is broken."
+    },
+    "auction": {
+      "title": "Auction",
+      "description": "Challenge someone: how many items in a category can you name in 20 seconds? Keep raising the bid until someone says 'Prove it!'.",
+      "shortRule": "Raise the bid or call it",
+      "rules": "The card drawer chooses **1 opponent**. The table picks a **category**.\n\nStarting with the drawer, both raise the bid on how many items they can name in **20 seconds**: *\"I can name 5\"*, *\"I can name 7\"*...\n\nWhen someone says **\"Prove it!\"**, start the timer. The other player must meet their own bid, with no repeats.\n\n**Example:** *football teams*\n\n- **Bid met:** whoever doubted loses\n- **Bid missed:** the bidder loses"
     },
     "eye_to_eye": {
       "title": "Eye to Eye",

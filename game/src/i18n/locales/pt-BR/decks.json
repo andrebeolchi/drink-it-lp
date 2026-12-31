@@ -48,6 +48,24 @@
       "shortRule": "Quem já fez leva",
       "rules": "O tirador da carta faz uma afirmação: **\"Eu nunca [algo]\"**.\n\nTodos os que **já fizeram** aquilo levam **1 penalidade**.\n\n**Exemplo:** *\"Eu nunca fui ao exterior\"*. Quem já viajou leva.\n\nMarque quem levou na lista abaixo."
     },
+    "hive_mind": {
+      "title": "Mente Coletiva",
+      "description": "Diga uma categoria e conte até 3. Todos gritam uma resposta ao mesmo tempo. Quem não coincidir com ninguém perde.",
+      "shortRule": "Pense igual a alguém ou perca",
+      "rules": "Quem tirou a carta fala uma **categoria** e conta **1, 2, 3**. Todos, inclusive quem tirou, gritam **uma resposta** ao mesmo tempo.\n\n**Exemplo:** *\"Sabor de pizza!\"*\n\n- Quem disser o mesmo que outra pessoa **se salva**\n- Quem não coincidir com ninguém **perde**\n- Se ninguém coincidir, perde **só quem tirou a carta**\n- Quem demorar ou mudar a resposta também **perde**\n\nMarque quem perdeu na lista abaixo."
+    },
+    "most_likely": {
+      "title": "Quem é Mais Provável",
+      "description": "Complete a frase 'Quem é mais provável de...' e conte até 3. Todos apontam para alguém. O mais apontado perde.",
+      "shortRule": "O mais apontado perde",
+      "rules": "Quem tirou a carta completa a frase **\"Quem é mais provável de...\"** e conta **1, 2, 3**.\n\nNo três, todos **apontam para alguém** ao mesmo tempo.\n\n**Exemplo:** *\"...mandar mensagem pro ex hoje?\"*\n\n- O **mais apontado perde**\n- Se empatar, **todos os empatados perdem**\n- Pode apontar para si mesmo\n\nMarque quem perdeu na lista abaixo."
+    },
+    "two_truths": {
+      "title": "Duas Verdades e uma Mentira",
+      "description": "Conte três coisas sobre você: duas verdades e uma mentira. No três, todos mostram com os dedos qual é a mentira. Quem errar perde.",
+      "shortRule": "Descubra a mentira",
+      "rules": "Quem tirou a carta conta **três coisas** sobre si: **duas verdades** e **uma mentira**.\n\nDepois conta **1, 2, 3** e todos os outros mostram com os dedos (**1**, **2** ou **3**) qual acham que é a **mentira**.\n\n**Exemplo:** *\"Já fui expulso de um casamento\"*\n\n- Quem errar **perde**\n- Se **todos acertarem**, perde quem contou\n\nMarque quem perdeu na lista abaixo."
+    },
     "putinha": {
       "title": "Putinha",
       "description": "Escolha um jogador. Toda vez que você levar uma penalidade, essa pessoa também leva (até 3 vezes).",
@@ -78,17 +96,35 @@
       "shortRule": "Pim e Pow seguem a roda; no Pam, aponte para o próximo!",
       "rules": "Quem tirou a carta começa dizendo **\"Pim\"**. O jogador seguinte no sentido horário diz **\"Pow\"**. O terceiro jogador deve dizer **\"Pam\"** e, obrigatoriamente, **apontar para qualquer pessoa** da roda. O jogo recomeça imediatamente com a pessoa que foi apontada dizendo **\"Pim\"**, e a sequência continua a partir dela.\n\n**Perde quem:**\n- Falar a palavra errada na sequência\n- Demorar demais para responder\n- Esquecer de apontar no \"Pam\"\n- Falar \"Pim\" fora de hora (sem ter sido apontado no turno anterior)"
     },
+    "i_went": {
+      "title": "Eu Fui...",
+      "description": "Comece com \"Eu fui...\". Cada um repete a frase inteira e acrescenta uma palavra. Quem errar perde.",
+      "shortRule": "Repita a frase e acrescente uma palavra",
+      "rules": "Quem tirou a carta começa a frase com **\"Eu fui...\"**. Em sentido **horário**, cada jogador repete a frase **inteira** e acrescenta **uma nova palavra** no final.\n\n**Exemplo:**\n- *\"Eu fui ao mercado\"*\n- *\"Eu fui ao mercado e comprei\"*\n- *\"Eu fui ao mercado e comprei pão\"*\n- *\"Eu fui ao mercado e comprei pão e mortadela\"*\n\nPalavrinhas de ligação (como *e*, *ao*, *de*) não contam como palavra nova.\n\n**Perde quem:**\n- Esquecer ou trocar uma palavra\n- Errar a ordem\n- Demorar demais para continuar"
+    },
     "salute": {
       "title": "Continência",
       "description": "Fique atento aos gestos! O último a fazer continência discretamente perde.",
       "shortRule": "O último a imitar a continência perde",
       "rules": "Quem tirou a carta deve, em **qualquer momento** do jogo e da forma mais **discreta possível**, colocar a mão na testa em sinal de continência.\n\nA partir do momento que notarem, todos os outros jogadores devem imitar o gesto o mais rápido possível.\n\nO **último** a perceber e fazer o gesto **perde**."
     },
+    "statue": {
+      "title": "Estátua",
+      "description": "Guarde esta carta. Quando quiser, congele sem avisar. O último a virar estátua perde.",
+      "shortRule": "O último a congelar perde",
+      "rules": "Quem tirou a carta **guarda** e escolhe a hora de usar, em **qualquer momento** do jogo.\n\nPara usar, **congele o corpo inteiro** sem avisar ninguém. Quem perceber deve **congelar também**, em silêncio.\n\nO **último** a virar estátua **perde**.\n\nDepois, toque no jogador que guardou a carta para registrar quem perdeu."
+    },
     "jokenpo": {
       "title": "Jokenpô",
       "description": "Desafie alguém para um duelo de Pedra-Papel-Tesoura. Melhor de 3. Quem perder leva a penalidade.",
       "shortRule": "Melhor de 3 vence",
       "rules": "O tirador escolhe **1 adversário**.\n\nJoguem **Pedra-Papel-Tesoura**, melhor de 3 rodadas.\n\nQuem obtiver **menos vitórias leva a penalidade**.\n\nEm caso de empate após 3 rodadas, joguem uma rodada extra até desempatar."
+    },
+    "auction": {
+      "title": "Leilão",
+      "description": "Desafie alguém: quantos itens de uma categoria vocês conseguem falar em 20 segundos? Subam o lance até alguém dizer 'Duvido!'.",
+      "shortRule": "Suba o lance ou duvide",
+      "rules": "Quem tirou a carta escolhe **1 adversário**. A mesa escolhe uma **categoria**.\n\nComeçando por quem tirou, os dois sobem o lance de quantos itens conseguem falar em **20 segundos**: *\"Falo 5\"*, *\"Falo 7\"*...\n\nQuando alguém disser **\"Duvido!\"**, inicie o tempo. O outro precisa cumprir o próprio lance, sem repetir.\n\n**Exemplo:** *times da Série A*\n\n- **Cumpriu:** perde quem duvidou\n- **Não cumpriu:** perde quem deu o lance"
     },
     "eye_to_eye": {
       "title": "Olho no Olho",

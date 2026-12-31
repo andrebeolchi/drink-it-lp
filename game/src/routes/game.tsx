@@ -1,4 +1,4 @@
-import { Bug, ChevronDown, Hand, Shield, Toilet, Users } from 'lucide-react'
+import { Bug, ChevronDown, Hand, PersonStanding, Shield, Toilet, Users } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -20,6 +20,8 @@ import { cn } from '@/components/ui/cn'
 import { Modal } from '@/components/ui/modal'
 import { Text } from '@/components/ui/text'
 
+type GestureToken = 'salute' | 'statue'
+
 export function Game() {
   const { t } = useTranslation('common')
   const navigate = useNavigate()
@@ -35,7 +37,7 @@ export function Game() {
 
   const [cardModalVisible, setCardModalVisible] = useState(false)
   const [inventoryPlayerId, setInventoryPlayerId] = useState<string | null>(null)
-  const [saluteSelectMode, setSaluteSelectMode] = useState(false)
+  const [gestureSelect, setGestureSelect] = useState<GestureToken | null>(null)
   const [carouselIndex, setCarouselIndex] = useState(0)
   const [debugVisible, setDebugVisible] = useState(false)
   const [debugCard, setDebugCard] = useState<DeckCard | null>(null)
@@ -69,15 +71,15 @@ export function Game() {
     setInventoryPlayerId(null)
   }
 
-  function handleUseSalute(loserId: string) {
-    if (!inventoryPlayer) return
-    registerDrink({ playerId: loserId, cardId: 'card_salute' })
+  function handleUseGesture(loserId: string) {
+    if (!inventoryPlayer || !gestureSelect) return
+    registerDrink({ playerId: loserId, cardId: `card_${gestureSelect}` })
     useGameStore.setState((state) => ({
       players: state.players.map((p) =>
-        p.id !== inventoryPlayer.id ? p : { ...p, inventory: { ...p.inventory, salute: p.inventory.salute - 1 } }
+        p.id !== inventoryPlayer.id ? p : { ...p, inventory: { ...p.inventory, [gestureSelect]: p.inventory[gestureSelect] - 1 } }
       ),
     }))
-    setSaluteSelectMode(false)
+    setGestureSelect(null)
     setInventoryPlayerId(null)
   }
 
@@ -122,7 +124,11 @@ export function Game() {
       <div className="flex gap-4 overflow-x-auto px-5 py-3">
         {orderedPlayers.map((player, index) => {
           const isCurrent = index === 0
-          const hasInventory = player.inventory.shields > 0 || player.inventory.bathroom > 0 || player.inventory.salute > 0
+          const hasInventory =
+            player.inventory.shields > 0 ||
+            player.inventory.bathroom > 0 ||
+            player.inventory.salute > 0 ||
+            player.inventory.statue > 0
           return (
             <button
               key={player.id}
@@ -154,6 +160,12 @@ export function Game() {
                   <span className="flex items-center gap-0.5 text-xs">
                     <Hand className="h-3.5 w-3.5" />
                     {player.inventory.salute > 1 && player.inventory.salute}
+                  </span>
+                )}
+                {player.inventory.statue > 0 && (
+                  <span className="flex items-center gap-0.5 text-xs">
+                    <PersonStanding className="h-3.5 w-3.5" />
+                    {player.inventory.statue > 1 && player.inventory.statue}
                   </span>
                 )}
               </div>
@@ -201,7 +213,7 @@ export function Game() {
         isVisible={!!inventoryPlayerId}
         onClose={() => {
           setInventoryPlayerId(null)
-          setSaluteSelectMode(false)
+          setGestureSelect(null)
         }}
       >
         {inventoryPlayer && (
@@ -213,7 +225,7 @@ export function Game() {
               </Text>
             </div>
 
-            {!saluteSelectMode ? (
+            {!gestureSelect ? (
               <>
                 {inventoryPlayer.inventory.bathroom > 0 && (
                   <Button onClick={handleUseBathroom}>
@@ -229,15 +241,20 @@ export function Game() {
                   </div>
                 )}
                 {inventoryPlayer.inventory.salute > 0 && (
-                  <Button onClick={() => setSaluteSelectMode(true)}>
+                  <Button onClick={() => setGestureSelect('salute')}>
                     <Hand className="h-4 w-4" /> {t('player.useSalute')}
+                  </Button>
+                )}
+                {inventoryPlayer.inventory.statue > 0 && (
+                  <Button onClick={() => setGestureSelect('statue')}>
+                    <PersonStanding className="h-4 w-4" /> {t('player.useStatue')}
                   </Button>
                 )}
                 <Button
                   variant="secondary"
                   onClick={() => {
                     setInventoryPlayerId(null)
-                    setSaluteSelectMode(false)
+                    setGestureSelect(null)
                   }}
                 >
                   {t('common.close')}
@@ -255,13 +272,13 @@ export function Game() {
                         <Text truncate className="flex-1 text-sm text-foreground">
                           {p.name}
                         </Text>
-                        <Button size="sm" variant="danger" className="w-auto" onClick={() => handleUseSalute(p.id)}>
+                        <Button size="sm" variant="danger" className="w-auto" onClick={() => handleUseGesture(p.id)}>
                           {t('card.loser')}
                         </Button>
                       </div>
                     ))}
                 </div>
-                <Button variant="secondary" onClick={() => setSaluteSelectMode(false)}>
+                <Button variant="secondary" onClick={() => setGestureSelect(null)}>
                   {t('common.cancel')}
                 </Button>
               </>

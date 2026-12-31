@@ -108,6 +108,8 @@
     "drawer": "Card drawer",
     "linkPlayer": "Link player",
     "lookDown": "Everyone look down",
+    "startCountdown": "Start {{seconds}} seconds",
+    "timeUp": "Time's up!",
     "lookUp": "Look up!",
     "start": "Start",
     "howToPlay": "How to play?",
@@ -161,6 +163,7 @@
     "bathroom": "WC",
     "useBathroom": "Use bathroom pass",
     "salute": "Salute",
-    "useSalute": "Use Salute"
+    "useSalute": "Use Salute",
+    "useStatue": "Use Statue"
   }
 }

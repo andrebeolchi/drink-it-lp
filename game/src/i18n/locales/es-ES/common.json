@@ -108,6 +108,8 @@
     "drawer": "Quién sacó la carta",
     "linkPlayer": "Vincular jugador",
     "lookDown": "Todos miren hacia abajo",
+    "startCountdown": "Iniciar {{seconds}} segundos",
+    "timeUp": "¡Se acabó el tiempo!",
     "lookUp": "¡Miren hacia arriba!",
     "start": "Iniciar",
     "howToPlay": "¿Cómo jugar?",
@@ -161,6 +163,7 @@
     "bathroom": "Baño",
     "useBathroom": "Usar pase de baño",
     "salute": "Saludo",
-    "useSalute": "Usar Saludo militar"
+    "useSalute": "Usar Saludo militar",
+    "useStatue": "Usar Estatua"
   }
 }

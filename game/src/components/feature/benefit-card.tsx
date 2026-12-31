@@ -28,6 +28,10 @@ export function BenefitCard({ card, onComplete }: CardProps) {
         if (benefitType === 'SALUTE') {
           return { ...p, inventory: { ...p.inventory, salute: p.inventory.salute + 1 } }
         }
+        if (benefitType === 'STATUE') {
+          // Sessions persisted before this card existed have no statue count
+          return { ...p, inventory: { ...p.inventory, statue: (p.inventory.statue ?? 0) + 1 } }
+        }
         return p
       }),
     }))

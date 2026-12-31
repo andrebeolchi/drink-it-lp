@@ -56,6 +56,24 @@ export const DECK: DeckCard[] = [
     i18nKey: 'decks:cards.never_have_i',
   },
   {
+    id: 'card_hive_mind',
+    category: 'GROUP',
+    minigameType: 'GROUP_DYNAMIC',
+    i18nKey: 'decks:cards.hive_mind',
+  },
+  {
+    id: 'card_most_likely',
+    category: 'GROUP',
+    minigameType: 'GROUP_DYNAMIC',
+    i18nKey: 'decks:cards.most_likely',
+  },
+  {
+    id: 'card_two_truths',
+    category: 'GROUP',
+    minigameType: 'GROUP_DYNAMIC',
+    i18nKey: 'decks:cards.two_truths',
+  },
+  {
     id: 'card_putinha',
     category: 'GROUP',
     minigameType: 'GROUP_DYNAMIC',
@@ -93,6 +111,12 @@ export const DECK: DeckCard[] = [
     minigameType: 'SEQUENTIAL_GAME',
     i18nKey: 'decks:cards.duck_game',
   },
+  {
+    id: 'card_i_went',
+    category: 'GAME',
+    minigameType: 'SEQUENTIAL_GAME',
+    i18nKey: 'decks:cards.i_went',
+  },
 
   // BENEFIT (salute)
   {
@@ -100,6 +124,12 @@ export const DECK: DeckCard[] = [
     category: 'BENEFIT',
     minigameType: 'BENEFIT',
     i18nKey: 'decks:cards.salute',
+  },
+  {
+    id: 'card_statue',
+    category: 'BENEFIT',
+    minigameType: 'BENEFIT',
+    i18nKey: 'decks:cards.statue',
   },
 
   // SHOWDOWN
@@ -114,6 +144,12 @@ export const DECK: DeckCard[] = [
     category: 'SHOWDOWN',
     minigameType: 'SHOWDOWN',
     i18nKey: 'decks:cards.jokenpo',
+  },
+  {
+    id: 'card_auction',
+    category: 'SHOWDOWN',
+    minigameType: 'SHOWDOWN',
+    i18nKey: 'decks:cards.auction',
   },
 
   // MODIFIER

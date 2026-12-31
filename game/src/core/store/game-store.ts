@@ -71,7 +71,7 @@ export const useGameStore = create<GameState>()(
           drinkCount: 0,
           drinkLog: [],
           isActive: true,
-          inventory: { shields: 0, bathroom: 0, salute: 0, linkedPlayers: [] },
+          inventory: { shields: 0, bathroom: 0, salute: 0, statue: 0, linkedPlayers: [] },
         }))
         set({
           players: resetPlayers,

@@ -13,11 +13,13 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/components/ui/cn'
 import { Text } from '@/components/ui/text'
 
+const AUCTION_SECONDS = 20
+
 type EyePhase = 'ready' | 'countdown' | 'select'
 
 export function ShowdownCard({ card, onComplete }: CardProps) {
-  if (card.id === 'card_jokenpo') {
-    return <JokenpoCard card={card} onComplete={onComplete} />
+  if (card.id === 'card_jokenpo' || card.id === 'card_auction') {
+    return <DuelCard card={card} onComplete={onComplete} />
   }
   return <EyeToEyeCard card={card} onComplete={onComplete} />
 }
@@ -124,7 +126,34 @@ function EyeToEyeCard({ card, onComplete }: CardProps) {
   )
 }
 
-function JokenpoCard({ card, onComplete }: CardProps) {
+function AuctionTimer() {
+  const { t } = useTranslation()
+  const [secondsLeft, setSecondsLeft] = useState<number | null>(null)
+
+  useEffect(() => {
+    if (secondsLeft === null || secondsLeft === 0) return
+    const timer = setTimeout(() => setSecondsLeft(secondsLeft - 1), 1000)
+    return () => clearTimeout(timer)
+  }, [secondsLeft])
+
+  if (secondsLeft === null) {
+    return (
+      <Button onClick={() => setSecondsLeft(AUCTION_SECONDS)}>
+        {t('card.startCountdown', { ns: 'common', seconds: AUCTION_SECONDS })}
+      </Button>
+    )
+  }
+
+  return (
+    <div className="flex items-center justify-center rounded-lg bg-surface-raised p-4">
+      <Text className={cn('font-bold', secondsLeft === 0 ? 'text-3xl text-danger' : 'text-5xl text-warning')}>
+        {secondsLeft === 0 ? t('card.timeUp', { ns: 'common' }) : secondsLeft}
+      </Text>
+    </div>
+  )
+}
+
+function DuelCard({ card, onComplete }: CardProps) {
   const { t } = useTranslation()
   const players = useGameStore((s) => s.players)
   const registerDrink = useGameStore((s) => s.registerDrink)
@@ -143,9 +172,13 @@ function JokenpoCard({ card, onComplete }: CardProps) {
   return (
     <CardBase card={card} title={t(`${card.i18nKey}.title`)} description={t(`${card.i18nKey}.description`)} onSkip={onComplete}>
       <div className="mt-2 flex flex-col gap-3">
-        <div className="flex items-center justify-center rounded-lg bg-surface-raised p-3">
-          <Text className="text-sm font-semibold text-foreground">{t('card.rpsInstruction', { ns: 'common' })}</Text>
-        </div>
+        {card.id === 'card_auction' ? (
+          <AuctionTimer />
+        ) : (
+          <div className="flex items-center justify-center rounded-lg bg-surface-raised p-3">
+            <Text className="text-sm font-semibold text-foreground">{t('card.rpsInstruction', { ns: 'common' })}</Text>
+          </div>
+        )}
         <Text className="text-sm font-medium text-muted">{t('card.selectTarget', { ns: 'common' })}</Text>
         <div className="flex flex-col gap-2">
           {activePlayers.map((player) => (

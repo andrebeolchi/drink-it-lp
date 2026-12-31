@@ -13,12 +13,19 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/components/ui/cn'
 import { Text } from '@/components/ui/text'
 
+const MULTI_SELECT_CARD_IDS = new Set([
+  'card_never_have_i',
+  'card_hive_mind',
+  'card_most_likely',
+  'card_two_truths',
+])
+
 export function GroupDynamicCard({ card, onComplete }: CardProps) {
   const { t } = useTranslation()
   const mountTimeRef = useRef(Date.now())
 
-  if (card.id === 'card_never_have_i') {
-    return <NeverHaveICard card={card} onComplete={onComplete} />
+  if (MULTI_SELECT_CARD_IDS.has(card.id)) {
+    return <MultiSelectCard card={card} onComplete={onComplete} />
   }
 
   if (card.id === 'card_putinha') {
@@ -42,7 +49,7 @@ export function GroupDynamicCard({ card, onComplete }: CardProps) {
   )
 }
 
-function NeverHaveICard({ card, onComplete }: CardProps) {
+function MultiSelectCard({ card, onComplete }: CardProps) {
   const { t } = useTranslation()
   const players = useGameStore((s) => s.players)
   const registerDrink = useGameStore((s) => s.registerDrink)

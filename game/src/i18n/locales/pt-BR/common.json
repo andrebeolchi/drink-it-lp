@@ -108,6 +108,8 @@
     "drawer": "Quem tirou a carta",
     "linkPlayer": "Vincular jogador",
     "lookDown": "Todos olhem para baixo",
+    "startCountdown": "Iniciar {{seconds}} segundos",
+    "timeUp": "Tempo esgotado!",
     "lookUp": "Olhem para cima!",
     "start": "Iniciar",
     "howToPlay": "Como jogar?",
@@ -161,6 +163,7 @@
     "bathroom": "WC",
     "useBathroom": "Usar passe de banheiro",
     "salute": "Continência",
-    "useSalute": "Usar Continência"
+    "useSalute": "Usar Continência",
+    "useStatue": "Usar Estátua"
   }
 }
