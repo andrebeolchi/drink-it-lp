@@ -26,6 +26,7 @@ export interface Player {
     bathroom: number
     salute: number
     statue: number
+    toast: number
     linkedPlayers: LinkedPlayer[]
   }
   isActive: boolean

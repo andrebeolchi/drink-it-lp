@@ -9,3 +9,4 @@ export type MinigameType =
   | 'HOT_POTATO'
   | 'REVERSO'
   | 'CAN_ROULETTE'
+  | 'SHOT_TRAY'

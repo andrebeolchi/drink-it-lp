@@ -3,6 +3,7 @@
     "title": "Sueca",
     "subtitle": "Configura tu partida",
     "startGame": "Comenzar Juego",
+    "continueGame": "Continuar partida",
     "addPlayer": "Añadir Jugador",
     "playerNamePlaceholder": "Nombre del jugador",
     "minPlayers": "Añade al menos 2 jugadores",
@@ -132,6 +133,41 @@
     "whoHadPotato": "¿Quién tenía la patata?",
     "reversoTarget": "Quién te penalizó la última vez:",
     "reversoSelf": "Nadie te ha penalizado todavía. ¡Llevas el primero tú para empezar!",
+    "shotTrayStart": "Servir la bandeja",
+    "shotTrayTurn": "Turno de",
+    "shotTrayChoose": "Elige un chupito",
+    "shotTrayDrinking": "¡Hasta el fondo...!",
+    "shotTrayNext": "Siguiente jugador",
+    "shotTrayPickButton": "¡Bebe!",
+    "shotTrayAddRule": "Crear regla",
+    "shotTrayShotLabel": "Chupito {{number}}",
+    "shotTrayShielded": "A {{name}} le tocó el fuerte, ¡pero el escudo le salvó!",
+    "shotTrayResult": {
+      "STRONG": {
+        "title": "¡EL FUERTE!",
+        "body": "A {{name}} le tocó el chupito premiado. ¡A beber!"
+      },
+      "WATER": {
+        "title": "¡Solo agua!",
+        "body": "{{name}} se salva y además se hidrata."
+      },
+      "EVERYONE": {
+        "title": "¡Ronda general!",
+        "body": "Todos beben."
+      },
+      "PICK": {
+        "title": "¡Dedo acusador!",
+        "body": "{{name}}, elige quién bebe."
+      },
+      "RULE": {
+        "title": "¡Ley del bar!",
+        "body": "{{name}}, inventa una regla que vale hasta el final del juego."
+      },
+      "SHIELD": {
+        "title": "¡Escudo!",
+        "body": "{{name}} tiene protección contra la próxima penalización."
+      }
+    },
     "canRouletteStart": "Comenzar la ruleta",
     "canRouletteTurn": "Turno de intentar",
     "canRoulettePress": "Intentar abrir la latita",
@@ -164,6 +200,7 @@
     "useBathroom": "Usar pase de baño",
     "salute": "Saludo",
     "useSalute": "Usar Saludo militar",
-    "useStatue": "Usar Estatua"
+    "useStatue": "Usar Estatua",
+    "useToast": "Usar Brindis"
   }
 }

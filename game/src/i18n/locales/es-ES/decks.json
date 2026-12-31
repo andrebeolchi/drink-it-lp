@@ -114,6 +114,12 @@
       "shortRule": "El último en congelarse pierde",
       "rules": "El que sacó la carta la **guarda** y elige cuándo usarla, en **cualquier momento** del juego.\n\nPara usarla, **congela todo el cuerpo** sin avisar a nadie. Quien se dé cuenta debe **congelarse también**, en silencio.\n\nEl **último** en convertirse en estatua **pierde**.\n\nDespués, toca al jugador que guardó la carta para registrar quién perdió."
     },
+    "toast": {
+      "title": "Brindis",
+      "description": "Guarda esta carta. Cuando quieras, levanta la mano para brindar. El último en brindar pierde.",
+      "shortRule": "El último en brindar pierde",
+      "rules": "El que sacó la carta la **guarda** y elige cuándo usarla, en **cualquier momento** del juego.\n\nPara usarla, **levanta la mano como quien alza una copa**, sin avisar a nadie. Quien se dé cuenta debe **levantar la mano también**.\n\nEl **último** en brindar **pierde**.\n\nDespués, toca al jugador que guardó la carta para registrar quién perdió."
+    },
     "jokenpo": {
       "title": "Cachipún",
       "description": "Desafía a alguien a un duelo de Piedra, Papel o Tijera. Al mejor de 3. Quien pierda, recibe la penalización.",
@@ -167,6 +173,12 @@
       "description": "Una latita, un misterio. En orden, cada uno intenta abrir la latita, que puede abrirse en cualquier momento. Quien la esté intentando abrir cuando eso pase, bebe.",
       "shortRule": "Intenta abrir la latita y reza",
       "rules": "Toca en **\"Comenzar la ruleta\"** para preparar la latita.\n\nEn orden, cada jugador toca el botón en pantalla para intentar abrir la latita.\n\nPuede abrirse en cualquier intento, nadie sabe cuándo.\n\nQuien la esté intentando abrir cuando **se abra**, bebe."
+    },
+    "shot_tray": {
+      "title": "Chupito Premiado",
+      "description": "Ocho chupitos iguales en la bandeja, y uno es el fuerte. En orden, cada uno elige un vaso y afronta la sorpresa. A quien le toque el fuerte, bebe.",
+      "shortRule": "Elige un chupito y reza",
+      "rules": "Toca **\"Servir la bandeja\"**. En orden, cada jugador elige **un vaso** en la pantalla.\n\n**Lo que puede haber dentro:**\n- **El fuerte:** a quien le toque bebe, y termina la ronda\n- **Agua (3 vasos):** te salvas\n- **Ronda general:** todos beben\n- **Dedo acusador:** elige a alguien para que beba\n- **Ley del bar:** inventa una regla que vale para el resto del juego\n- **Escudo:** bloquea tu próxima penalización\n\nLa bandeja solo se detiene cuando alguien encuentra **el fuerte**."
     },
     "duck_game": {
       "title": "Pato ¿Qué?",

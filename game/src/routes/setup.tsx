@@ -1,6 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod'
 import { ChevronRight } from 'lucide-react'
-import { useState } from 'react'
 import { Controller, useForm } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -9,7 +8,6 @@ import { z } from 'zod'
 import { useCustomCardsStore } from '@/core/store/custom-cards-store'
 import { useGameStore } from '@/core/store/game-store'
 import { useSettingsStore } from '@/core/store/settings-store'
-import type { Player } from '@/core/types/player'
 
 import { DECK } from '@/modules/deck/deck'
 import { createPlayer, getNextAvatarColor } from '@/modules/players/player-utils'
@@ -33,7 +31,9 @@ export function Setup() {
   const setLanguage = useSettingsStore((s) => s.setLanguage)
   const disabledCardIds = useSettingsStore((s) => s.disabledCardIds)
   const customCards = useCustomCardsStore((s) => s.cards)
-  const [players, setPlayers] = useState<Player[]>([])
+  const players = useGameStore((s) => s.setupPlayers)
+  const setPlayers = useGameStore((s) => s.setSetupPlayers)
+  const isGameActive = useGameStore((s) => s.isGameActive)
 
   const {
     control,
@@ -44,12 +44,12 @@ export function Setup() {
 
   function onAddPlayer({ name }: FormData) {
     const avatarColor = getNextAvatarColor(players)
-    setPlayers((prev) => [...prev, createPlayer({ name, avatarColor })])
+    setPlayers([...players, createPlayer({ name, avatarColor })])
     reset()
   }
 
   function onRemovePlayer(id: string) {
-    setPlayers((prev) => prev.filter((p) => p.id !== id))
+    setPlayers(players.filter((p) => p.id !== id))
   }
 
   const noCardsAvailable = disabledCardIds.length >= DECK.length && customCards.length === 0
@@ -151,7 +151,14 @@ export function Setup() {
 
       <div className="border-t border-border px-6 py-3">
         {noCardsAvailable && <Text className="mb-2 text-center text-xs text-warning">{t('setup.noCardsAvailable')}</Text>}
-        <Button onClick={onStartGame} disabled={players.length < 2 || noCardsAvailable}>
+        {isGameActive && (
+          <Button className="mb-3" onClick={() => navigate('/game', { replace: true })}>
+            {t('setup.continueGame')}
+          </Button>
+        )}
+        <Button
+          variant={isGameActive ? 'secondary' : 'default'}
+          onClick={onStartGame} disabled={players.length < 2 || noCardsAvailable}>
           {t('setup.startGame')}
         </Button>
       </div>

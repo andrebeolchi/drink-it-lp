@@ -246,3 +246,39 @@ textarea {
 .animate-can-droplet {
   animation: can-droplet-fly 650ms ease-out forwards;
 }
+
+@keyframes shot-drink {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  20%,
+  35% {
+    transform: translateY(-6px) rotate(-6deg);
+  }
+  65%,
+  85% {
+    transform: translateY(-10px) rotate(70deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes shot-empty {
+  0%,
+  45% {
+    transform: translateY(0);
+  }
+  85%,
+  100% {
+    transform: translateY(54px);
+  }
+}
+
+.animate-shot-drink {
+  animation: shot-drink 1100ms ease-in-out forwards;
+}
+
+.animate-shot-empty {
+  animation: shot-empty 1100ms ease-in forwards;
+}

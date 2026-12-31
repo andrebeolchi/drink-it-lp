@@ -33,6 +33,7 @@ export function createPlayer({ name, avatarColor }: { name: string; avatarColor:
       bathroom: 0,
       salute: 0,
       statue: 0,
+      toast: 0,
       linkedPlayers: [],
     },
     isActive: true,

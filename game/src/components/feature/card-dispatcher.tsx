@@ -10,6 +10,7 @@ import { ModifierCard } from '@/components/feature/modifier-card'
 import { ReflexGameCard } from '@/components/feature/reflex-game-card'
 import { ReversoCard } from '@/components/feature/reverso-card'
 import { SequentialGameCard } from '@/components/feature/sequential-game-card'
+import { ShotTrayCard } from '@/components/feature/shot-tray-card'
 import { ShowdownCard } from '@/components/feature/showdown-card'
 
 registerCardComponent('DIRECT_TARGET', DirectTargetCard)
@@ -22,6 +23,7 @@ registerCardComponent('BENEFIT', BenefitCard)
 registerCardComponent('HOT_POTATO', HotPotatoCard)
 registerCardComponent('REVERSO', ReversoCard)
 registerCardComponent('CAN_ROULETTE', CanRouletteCard)
+registerCardComponent('SHOT_TRAY', ShotTrayCard)
 
 interface Props {
   card: DeckCard | null

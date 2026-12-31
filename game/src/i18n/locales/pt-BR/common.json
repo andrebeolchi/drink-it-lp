@@ -3,6 +3,7 @@
     "title": "Sueca",
     "subtitle": "Configure sua partida",
     "startGame": "Começar Jogo",
+    "continueGame": "Continuar partida",
     "addPlayer": "Adicionar Jogador",
     "playerNamePlaceholder": "Nome do jogador",
     "minPlayers": "Adicione pelo menos 2 jogadores",
@@ -132,6 +133,41 @@
     "whoHadPotato": "Quem estava com a batata?",
     "reversoTarget": "Quem te penalizou da última vez:",
     "reversoSelf": "Ninguém te penalizou ainda. Você leva o primeiro pra começar!",
+    "shotTrayStart": "Servir a bandeja",
+    "shotTrayTurn": "Vez de",
+    "shotTrayChoose": "Escolha um shot",
+    "shotTrayDrinking": "Virando...",
+    "shotTrayNext": "Próximo jogador",
+    "shotTrayPickButton": "Bebe!",
+    "shotTrayAddRule": "Criar regra",
+    "shotTrayShotLabel": "Shot {{number}}",
+    "shotTrayShielded": "{{name}} pegou a braba, mas o escudo salvou!",
+    "shotTrayResult": {
+      "STRONG": {
+        "title": "A BRABA!",
+        "body": "{{name}} pegou o shot premiado. Vira!"
+      },
+      "WATER": {
+        "title": "Só água!",
+        "body": "{{name}} se salvou e ainda se hidratou."
+      },
+      "EVERYONE": {
+        "title": "Rodada geral!",
+        "body": "Todo mundo bebe."
+      },
+      "PICK": {
+        "title": "Dedo-duro!",
+        "body": "{{name}}, escolha quem vai beber."
+      },
+      "RULE": {
+        "title": "Lei do bar!",
+        "body": "{{name}}, invente uma regra que vale até o fim do jogo."
+      },
+      "SHIELD": {
+        "title": "Escudo!",
+        "body": "{{name}} está protegido da próxima penalidade."
+      }
+    },
     "canRouletteStart": "Começar a roleta",
     "canRouletteTurn": "Vez de tentar abrir",
     "canRoulettePress": "Tentar abrir a latinha",
@@ -164,6 +200,7 @@
     "useBathroom": "Usar passe de banheiro",
     "salute": "Continência",
     "useSalute": "Usar Continência",
-    "useStatue": "Usar Estátua"
+    "useStatue": "Usar Estátua",
+    "useToast": "Usar Brinde"
   }
 }

@@ -114,6 +114,12 @@
       "shortRule": "O último a congelar perde",
       "rules": "Quem tirou a carta **guarda** e escolhe a hora de usar, em **qualquer momento** do jogo.\n\nPara usar, **congele o corpo inteiro** sem avisar ninguém. Quem perceber deve **congelar também**, em silêncio.\n\nO **último** a virar estátua **perde**.\n\nDepois, toque no jogador que guardou a carta para registrar quem perdeu."
     },
+    "toast": {
+      "title": "Brinde",
+      "description": "Guarde esta carta. Quando quiser, levante a mão para brindar. O último a brindar perde.",
+      "shortRule": "O último a brindar perde",
+      "rules": "Quem tirou a carta **guarda** e escolhe a hora de usar, em **qualquer momento** do jogo.\n\nPara usar, **levante a mão como quem ergue um copo**, sem avisar ninguém. Quem perceber deve **levantar a mão também**.\n\nO **último** a brindar **perde**.\n\nDepois, toque no jogador que guardou a carta para registrar quem perdeu."
+    },
     "jokenpo": {
       "title": "Jokenpô",
       "description": "Desafie alguém para um duelo de Pedra-Papel-Tesoura. Melhor de 3. Quem perder leva a penalidade.",
@@ -167,6 +173,12 @@
       "description": "Uma latinha, um mistério. Em ordem, cada um tenta abrir a latinha, que pode abrir a qualquer momento. Quem estiver tentando quando isso acontecer, bebe.",
       "shortRule": "Tente abrir a latinha e reze",
       "rules": "Toque em **\"Começar a roleta\"** para preparar a latinha.\n\nEm ordem, cada jogador toca o botão na tela para tentar abrir a latinha.\n\nEla pode abrir a qualquer tentativa, ninguém sabe quando.\n\nQuem estiver tentando quando ela **abrir**, bebe."
+    },
+    "shot_tray": {
+      "title": "Shot Premiado",
+      "description": "Oito shots iguais na bandeja, e um deles é a braba. Em ordem, cada um escolhe um copo e encara a surpresa. Quem pegar a braba bebe.",
+      "shortRule": "Escolha um shot e reze",
+      "rules": "Toque em **\"Servir a bandeja\"**. Em ordem, cada jogador escolhe **um copo** na tela.\n\n**O que pode ter dentro:**\n- **A braba:** quem pegou bebe, e a rodada acaba\n- **Água (3 copos):** se salvou\n- **Rodada geral:** todo mundo bebe\n- **Dedo-duro:** escolha alguém para beber\n- **Lei do bar:** invente uma regra que vale para o resto do jogo\n- **Escudo:** bloqueia sua próxima penalidade\n\nA bandeja só para quando alguém achar **a braba**."
     },
     "duck_game": {
       "title": "Pato Quê",

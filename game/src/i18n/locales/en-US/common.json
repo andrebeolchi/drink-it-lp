@@ -3,6 +3,7 @@
     "title": "Party It",
     "subtitle": "Set up your game",
     "startGame": "Start Game",
+    "continueGame": "Continue game",
     "addPlayer": "Add Player",
     "playerNamePlaceholder": "Player name",
     "minPlayers": "Add at least 2 players",
@@ -132,6 +133,41 @@
     "whoHadPotato": "Who had the potato?",
     "reversoTarget": "Who penalized you last time:",
     "reversoSelf": "No one has penalized you yet. Take the first penalty to start!",
+    "shotTrayStart": "Serve the tray",
+    "shotTrayTurn": "Turn of",
+    "shotTrayChoose": "Pick a shot",
+    "shotTrayDrinking": "Bottoms up...",
+    "shotTrayNext": "Next player",
+    "shotTrayPickButton": "Drink!",
+    "shotTrayAddRule": "Create rule",
+    "shotTrayShotLabel": "Shot {{number}}",
+    "shotTrayShielded": "{{name}} got the strong one, but the shield saved them!",
+    "shotTrayResult": {
+      "STRONG": {
+        "title": "THE STRONG ONE!",
+        "body": "{{name}} got the lucky shot. Drink up!"
+      },
+      "WATER": {
+        "title": "Just water!",
+        "body": "{{name}} is safe, and hydrated too."
+      },
+      "EVERYONE": {
+        "title": "Drinks all round!",
+        "body": "Everyone drinks."
+      },
+      "PICK": {
+        "title": "Finger pointer!",
+        "body": "{{name}}, choose who drinks."
+      },
+      "RULE": {
+        "title": "Bar law!",
+        "body": "{{name}}, make up a rule that lasts until the game ends."
+      },
+      "SHIELD": {
+        "title": "Shield!",
+        "body": "{{name}} is protected from the next penalty."
+      }
+    },
     "canRouletteStart": "Start the roulette",
     "canRouletteTurn": "Turn to try",
     "canRoulettePress": "Try to open the can",
@@ -164,6 +200,7 @@
     "useBathroom": "Use bathroom pass",
     "salute": "Salute",
     "useSalute": "Use Salute",
-    "useStatue": "Use Statue"
+    "useStatue": "Use Statue",
+    "useToast": "Use Toast"
   }
 }

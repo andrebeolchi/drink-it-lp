@@ -131,6 +131,12 @@ export const DECK: DeckCard[] = [
     minigameType: 'BENEFIT',
     i18nKey: 'decks:cards.statue',
   },
+  {
+    id: 'card_toast',
+    category: 'BENEFIT',
+    minigameType: 'BENEFIT',
+    i18nKey: 'decks:cards.toast',
+  },
 
   // SHOWDOWN
   {
@@ -194,5 +200,13 @@ export const DECK: DeckCard[] = [
     category: 'REFLEX',
     minigameType: 'CAN_ROULETTE',
     i18nKey: 'decks:cards.can_roulette',
+  },
+
+  // SHOT_TRAY
+  {
+    id: 'card_shot_tray',
+    category: 'GAME',
+    minigameType: 'SHOT_TRAY',
+    i18nKey: 'decks:cards.shot_tray',
   },
 ]

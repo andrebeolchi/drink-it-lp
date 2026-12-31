@@ -25,6 +25,7 @@ export const CARD_REGISTRY: Record<MinigameType, CardResolver> = {
   HOT_POTATO: { component: null, fullScreen: true, requiresTimer: true },
   REVERSO: { component: null, fullScreen: false, requiresTimer: false },
   CAN_ROULETTE: { component: null, fullScreen: true, requiresTimer: false },
+  SHOT_TRAY: { component: null, fullScreen: false, requiresTimer: false },
 }
 
 export function registerCardComponent(type: MinigameType, component: ComponentType<CardProps>): void {

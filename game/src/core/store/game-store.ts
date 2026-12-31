@@ -5,6 +5,7 @@ import { Analytics } from '@/core/analytics'
 import { applyModifierMiddleware } from '@/core/engine/modifier-middleware'
 import { StorageKeys } from '@/core/storage/keys'
 import { webStorage } from '@/core/storage/local-storage'
+import type { ShotTrayRound } from '@/core/engine/games/shot-tray'
 import type { ActiveModifier, DeckCard } from '@/core/types/card'
 import type { Player } from '@/core/types/player'
 
@@ -33,7 +34,15 @@ interface GameState {
   activeModifiers: ActiveModifier[]
   isGameActive: boolean
   startTimestamp: number
+  // Whether the drawn card is still being played, so it reopens after leaving the screen
+  isCardOpen: boolean
+  shotTrayRound: ShotTrayRound | null
+  // Players typed on the setup screen, kept between visits and games
+  setupPlayers: Player[]
 
+  setSetupPlayers: (players: Player[]) => void
+  setShotTrayRound: (round: ShotTrayRound | null) => void
+  closeCard: () => void
   startGame: (params: { players: Player[] }) => void
   drawCard: () => DeckCard | null
   registerDrink: (params: RegisterDrinkParams) => void
@@ -55,14 +64,25 @@ const initialState = {
   activeModifiers: [],
   isGameActive: false,
   startTimestamp: 0,
+  isCardOpen: false,
+  shotTrayRound: null,
 }
 
 export const useGameStore = create<GameState>()(
   persist(
     (set, get) => ({
       ...initialState,
+      setupPlayers: [],
+
+      setSetupPlayers: (setupPlayers) => set({ setupPlayers }),
+
+      setShotTrayRound: (shotTrayRound) => set({ shotTrayRound }),
+
+      closeCard: () => set({ isCardOpen: false, shotTrayRound: null }),
 
       startGame: ({ players }) => {
+        // Starting over an unfinished game still records it in the history
+        if (get().isGameActive && get().discardPile.length > 0) get().endGame()
         const { disabledCardIds } = useSettingsStore.getState()
         const { cards: customCards } = useCustomCardsStore.getState()
         const filteredDeck = DECK.filter((c) => !disabledCardIds.includes(c.id))
@@ -71,7 +91,7 @@ export const useGameStore = create<GameState>()(
           drinkCount: 0,
           drinkLog: [],
           isActive: true,
-          inventory: { shields: 0, bathroom: 0, salute: 0, statue: 0, linkedPlayers: [] },
+          inventory: { shields: 0, bathroom: 0, salute: 0, statue: 0, toast: 0, linkedPlayers: [] },
         }))
         set({
           players: resetPlayers,
@@ -81,6 +101,8 @@ export const useGameStore = create<GameState>()(
           activeModifiers: [],
           isGameActive: true,
           startTimestamp: Date.now(),
+          isCardOpen: false,
+          shotTrayRound: null,
         })
         Analytics.gameStarted({ player_count: players.length })
       },
@@ -99,6 +121,8 @@ export const useGameStore = create<GameState>()(
           deck,
           currentCardIndex: nextIndex,
           discardPile: [...discardPile, card],
+          isCardOpen: true,
+          shotTrayRound: null,
         })
         Analytics.cardDrawn({ card_id: card.id, category: card.category })
         return card
@@ -208,7 +232,7 @@ export const useGameStore = create<GameState>()(
 
       endGame: () => {
         const { players, discardPile, startTimestamp } = get()
-        set({ isGameActive: false })
+        set({ isGameActive: false, isCardOpen: false, shotTrayRound: null })
         const totalDrinks = players.reduce((sum, p) => sum + p.drinkCount, 0)
         Analytics.gameEnded({ player_count: players.length, total_drinks: totalDrinks })
         saveSession({ players, discardPile, startTimestamp })

@@ -114,6 +114,12 @@
       "shortRule": "Last to freeze loses",
       "rules": "The card drawer **keeps it** and chooses when to use it, at **any moment** of the game.\n\nTo use it, **freeze your whole body** without telling anyone. Whoever notices must **freeze too**, in silence.\n\nThe **last** one to become a statue **loses**.\n\nThen tap the player who kept the card to record who lost."
     },
+    "toast": {
+      "title": "Toast",
+      "description": "Keep this card. Whenever you like, raise your hand for a toast. The last one to join loses.",
+      "shortRule": "Last to toast loses",
+      "rules": "The card drawer **keeps it** and chooses when to use it, at **any moment** of the game.\n\nTo use it, **raise your hand as if lifting a glass**, without telling anyone. Whoever notices must **raise their hand too**.\n\nThe **last** one to toast **loses**.\n\nThen tap the player who kept the card to record who lost."
+    },
     "jokenpo": {
       "title": "Rock-Paper-Scissors",
       "description": "Challenge someone to a Rock-Paper-Scissors duel. Best of 3. Whoever loses gets penalized.",
@@ -167,6 +173,12 @@
       "description": "One can, one mystery. In order, everyone tries to open the can, which can pop at any moment. Whoever is trying when it does gets penalized.",
       "shortRule": "Try to open the can and pray",
       "rules": "Tap **\"Start the roulette\"** to prep the can.\n\nIn order, each player taps the on-screen button to try opening the can.\n\nIt can pop on any attempt, nobody knows when.\n\nWhoever is trying when it **pops** gets penalized."
+    },
+    "shot_tray": {
+      "title": "Lucky Shot",
+      "description": "Eight identical shots on the tray, and one is the strong one. In order, everyone picks a glass and faces the surprise. Whoever gets the strong one drinks.",
+      "shortRule": "Pick a shot and pray",
+      "rules": "Tap **\"Serve the tray\"**. In order, each player picks **one glass** on the screen.\n\n**What could be inside:**\n- **The strong one:** whoever got it drinks, and the round ends\n- **Water (3 glasses):** you are safe\n- **Drinks all round:** everyone drinks\n- **Finger pointer:** choose someone to drink\n- **Bar law:** make up a rule that lasts for the rest of the game\n- **Shield:** blocks your next penalty\n\nThe tray only stops when someone finds **the strong one**."
     },
     "duck_game": {
       "title": "Duck What?",

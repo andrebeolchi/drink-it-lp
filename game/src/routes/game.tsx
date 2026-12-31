@@ -1,4 +1,4 @@
-import { Bug, ChevronDown, Hand, PersonStanding, Shield, Toilet, Users } from 'lucide-react'
+import { Bug, ChevronDown, Hand, PersonStanding, Shield, Toilet, Users, Wine } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -20,7 +20,7 @@ import { cn } from '@/components/ui/cn'
 import { Modal } from '@/components/ui/modal'
 import { Text } from '@/components/ui/text'
 
-type GestureToken = 'salute' | 'statue'
+type GestureToken = 'salute' | 'statue' | 'toast'
 
 export function Game() {
   const { t } = useTranslation('common')
@@ -35,15 +35,17 @@ export function Game() {
   const language = useSettingsStore((s) => s.language)
   const setLanguage = useSettingsStore((s) => s.setLanguage)
 
-  const [cardModalVisible, setCardModalVisible] = useState(false)
+  const closeCard = useGameStore((s) => s.closeCard)
+  const [cardModalVisible, setCardModalVisible] = useState(() => useGameStore.getState().isCardOpen)
   const [inventoryPlayerId, setInventoryPlayerId] = useState<string | null>(null)
   const [gestureSelect, setGestureSelect] = useState<GestureToken | null>(null)
-  const [carouselIndex, setCarouselIndex] = useState(0)
   const [debugVisible, setDebugVisible] = useState(false)
   const [debugCard, setDebugCard] = useState<DeckCard | null>(null)
   const [managePlayersVisible, setManagePlayersVisible] = useState(false)
   const cardCountRef = useRef(0)
 
+  // Every drawn card is one turn, so the turn survives leaving the screen
+  const carouselIndex = Math.max(0, discardPile.length - (cardModalVisible ? 1 : 0))
   const activePlayers = players.filter((p) => p.isActive)
   const currentIdx = activePlayers.length > 0 ? carouselIndex % activePlayers.length : 0
   const orderedPlayers = [...activePlayers.slice(currentIdx), ...activePlayers.slice(0, currentIdx)]
@@ -128,7 +130,8 @@ export function Game() {
             player.inventory.shields > 0 ||
             player.inventory.bathroom > 0 ||
             player.inventory.salute > 0 ||
-            player.inventory.statue > 0
+            player.inventory.statue > 0 ||
+            player.inventory.toast > 0
           return (
             <button
               key={player.id}
@@ -168,6 +171,12 @@ export function Game() {
                     {player.inventory.statue > 1 && player.inventory.statue}
                   </span>
                 )}
+                {player.inventory.toast > 0 && (
+                  <span className="flex items-center gap-0.5 text-xs">
+                    <Wine className="h-3.5 w-3.5" />
+                    {player.inventory.toast > 1 && player.inventory.toast}
+                  </span>
+                )}
               </div>
             </button>
           )
@@ -204,8 +213,8 @@ export function Game() {
         card={currentCard}
         isVisible={cardModalVisible}
         onComplete={() => {
+          closeCard()
           setCardModalVisible(false)
-          setCarouselIndex((i) => i + 1)
         }}
       />
 
@@ -248,6 +257,11 @@ export function Game() {
                 {inventoryPlayer.inventory.statue > 0 && (
                   <Button onClick={() => setGestureSelect('statue')}>
                     <PersonStanding className="h-4 w-4" /> {t('player.useStatue')}
+                  </Button>
+                )}
+                {inventoryPlayer.inventory.toast > 0 && (
+                  <Button onClick={() => setGestureSelect('toast')}>
+                    <Wine className="h-4 w-4" /> {t('player.useToast')}
                   </Button>
                 )}
                 <Button

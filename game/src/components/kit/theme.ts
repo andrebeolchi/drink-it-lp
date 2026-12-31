@@ -34,4 +34,5 @@ export const CARD_BORDER_CLASSES: Record<MinigameType, string> = {
   BENEFIT: 'border-card-benefit',
   REVERSO: 'border-card-action',
   CAN_ROULETTE: 'border-card-reflex',
+  SHOT_TRAY: 'border-card-game',
 }

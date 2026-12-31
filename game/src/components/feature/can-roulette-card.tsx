@@ -23,6 +23,7 @@ export function CanRouletteCard({ card, onComplete }: CardProps) {
   const allPlayers = useGameStore((s) => s.players)
   const currentCardIndex = useGameStore((s) => s.currentCardIndex)
   const registerDrink = useGameStore((s) => s.registerDrink)
+  const closeCard = useGameStore((s) => s.closeCard)
   const soundEnabled = useSettingsStore((s) => s.soundEnabled)
   const players = allPlayers.filter((p) => p.isActive)
 
@@ -63,6 +64,7 @@ export function CanRouletteCard({ card, onComplete }: CardProps) {
       setPressCount(nextCount)
       setPhase('popped')
       registerDrink({ playerId: currentPresser.id, cardId: card.id })
+      closeCard()
       Analytics.minigameCompleted({
         type: card.minigameType,
         duration_ms: Date.now() - mountTimeRef.current,
