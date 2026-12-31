@@ -1,4 +1,4 @@
-import { Bug, ChevronDown, Hand, PersonStanding, Shield, Toilet, Users, Wine } from 'lucide-react'
+import { Bug, ChevronDown, Hand, LogOut, PersonStanding, Shield, Toilet, Users, Wine } from 'lucide-react'
 import { useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { useNavigate } from 'react-router-dom'
@@ -41,6 +41,7 @@ export function Game() {
   const [gestureSelect, setGestureSelect] = useState<GestureToken | null>(null)
   const [debugVisible, setDebugVisible] = useState(false)
   const [debugCard, setDebugCard] = useState<DeckCard | null>(null)
+  const [endGameVisible, setEndGameVisible] = useState(false)
   const [managePlayersVisible, setManagePlayersVisible] = useState(false)
   const cardCountRef = useRef(0)
 
@@ -97,7 +98,7 @@ export function Game() {
 
       <div className="flex items-center justify-between px-5 pt-4">
         <Text as="h1" className="text-xl font-bold text-foreground">
-          {t('game.drawCard')}
+          {t('setup.title')}
         </Text>
         <div className="flex items-center gap-2">
           <button
@@ -120,6 +121,13 @@ export function Game() {
               <Bug className="h-4 w-4 text-subtle" />
             </button>
           )}
+          <button
+            onClick={() => setEndGameVisible(true)}
+            aria-label={t('game.endGame')}
+            className="ml-1 rounded-full border border-border p-1.5"
+          >
+            <LogOut className="h-4 w-4 text-muted" />
+          </button>
         </div>
       </div>
 
@@ -184,10 +192,6 @@ export function Game() {
       </div>
 
       <div className="flex flex-col gap-4 px-5 pt-6">
-        <Button size="lg" onClick={handleDrawCard}>
-          {t('game.drawCard')}
-        </Button>
-
         {discardPile.length > 0 && (
           <div>
             <Text className="mb-1.5 text-xs font-medium text-subtle">{t('game.recentCards')}</Text>
@@ -304,10 +308,24 @@ export function Game() {
       <ManagePlayersSheet isVisible={managePlayersVisible} onClose={() => setManagePlayersVisible(false)} />
 
       <div className="border-t border-border px-5 py-4">
-        <Button variant="danger" onClick={handleEndGame}>
-          {t('game.endGame')}
+        <Button size="lg" onClick={handleDrawCard}>
+          {t('game.drawCard')}
         </Button>
       </div>
+
+      <Modal isVisible={endGameVisible} onClose={() => setEndGameVisible(false)}>
+        <div className="flex flex-col gap-4 p-5">
+          <Text className="text-base text-foreground">{t('game.confirmEndGame')}</Text>
+          <div className="flex gap-3">
+            <Button variant="secondary" onClick={() => setEndGameVisible(false)}>
+              {t('common.cancel')}
+            </Button>
+            <Button variant="danger" onClick={handleEndGame}>
+              {t('game.endGame')}
+            </Button>
+          </div>
+        </div>
+      </Modal>
 
       {import.meta.env.DEV && (
         <>

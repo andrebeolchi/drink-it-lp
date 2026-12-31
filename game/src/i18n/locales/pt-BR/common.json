@@ -35,6 +35,7 @@
     "drawCard": "Puxar Carta",
     "turnOf": "Vez de",
     "endGame": "Encerrar Jogo",
+    "confirmEndGame": "Encerrar a partida e ver o placar final?",
     "drinkCount": "{{count}} ponto",
     "drinkCount_plural": "{{count}} pontos",
     "activeModifiers": "Regra ativa",

@@ -35,6 +35,7 @@
     "drawCard": "Draw Card",
     "turnOf": "Turn of",
     "endGame": "End Game",
+    "confirmEndGame": "End the game and see the final leaderboard?",
     "drinkCount": "{{count}} point",
     "drinkCount_plural": "{{count}} points",
     "activeModifiers": "Active Rule",
